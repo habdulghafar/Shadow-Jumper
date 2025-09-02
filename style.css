@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: radial-gradient(circle, #0f0f0f, #000000);
+  color: #00ffcc;
+  text-align: center;
+}
+
+#login-screen {
+  margin-top: 100px;
+}
+
+input, button {
+  padding: 10px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+}
+
+button {
+  background-color: #00ffcc;
+  color: #000;
+  cursor: pointer;
+}
+
+canvas {
+  border: 2px solid #00ffcc;
+  display: block;
+  margin: 20px auto;
+}
+
+#hud {
+  font-size: 20px;
+  margin-top: -20px;
+  color: #fff;
+}
